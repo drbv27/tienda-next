@@ -11,25 +11,25 @@ const Header = () => {
         <nav className="flex justify-end gap-2">
             <Link 
                 href={"/"}
-                className="btn-agregar"
+                className="btn-agregar shadow-md shadow-orange-600/30 trasition duration-200 hover:scale-105 hover:shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
                 Inicio
             </Link>
             <Link 
                 href={"/contacto"}
-                className="btn-agregar"
+                className="btn-agregar shadow-md shadow-orange-600/30 trasition duration-200 hover:scale-105 hover:shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
                 Contacto
             </Link>
             <Link 
                 href={"/acerca"}
-                className="btn-agregar"
+                className="btn-agregar shadow-md shadow-orange-600/30 trasition duration-200 hover:scale-105 hover:shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
                 Nosotros
             </Link>
             <Link 
                 href={"/recursos"}
-                className="btn-agregar"
+                className="btn-agregar shadow-md shadow-orange-600/30 trasition duration-200 hover:scale-105 hover:shadow-lg active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
                 Recursos
             </Link>

@@ -2,6 +2,7 @@
 
 import { FaShoppingCart } from "react-icons/fa"
 import { useCarrito } from "./CarritoProvider"
+import { toast } from "@/components/ui/toast"
 
 
 
@@ -12,6 +13,11 @@ const BotonAgregar = ({producto}) => {
 
     const agregarCarrito = () => {
         agregar(producto)
+        toast.add({
+          title:"Agregado al carrito",
+          description:producto.nombre,
+          type:"success"
+        })
     }
   return (
     <button
