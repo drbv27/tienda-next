@@ -10,6 +10,7 @@ import Image from "next/image"
 const GaleriaProducto = ({imagenes,titulo}) => {
     //si el producto tiene una sola imagen, no hay que lanzar carousel sino mostrar esa unica imagen
     if(imagenes.length === 1){
+        return(
         <Image
             src={imagenes[0]}
             alt={titulo}
@@ -17,6 +18,7 @@ const GaleriaProducto = ({imagenes,titulo}) => {
             height={500}
             className="h-auto w-full self-start rounded-xl bg-orange-50"
             />
+            )
     }
   return (
     <Carousel opts={{loop:true}} className="self-start">

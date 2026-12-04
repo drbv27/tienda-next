@@ -9,11 +9,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+import GaleriaProducto from "@/app/components/GaleriaProducto";
 
 
 const ProductPage = async ({ params }) => {
     const { id } = await(params)
-    await new Promise(r => setTimeout(r,3000))
+    //await new Promise(r => setTimeout(r,3000))
     const res = await fetch(`https://dummyjson.com/products/${id}`)
     if(!res.ok) notFound()
     const pdt = await res.json()
@@ -32,13 +33,7 @@ const ProductPage = async ({ params }) => {
             <FaArrowLeft /> Volver
         </Link>
         <div className="grid gap-8 rounded-2xl bg-white p-6 shadow-md md:grid-cols-2 mt-2">
-            <Image
-                src={pdt.images[0]}
-                alt={pdt.description}
-                width={500}
-                height={500}
-                className="h-auto w-full self-start rounded-xl bg-orange-50"
-                />
+            <GaleriaProducto imagenes={pdt.images} titulo={pdt.title}/>
             <div className="flex flex-col gap-4">
                 <span className="self-start rounded-full bg-orange-100 px-3 py-1 text-sm font-semibold capitalize text-orange-700">
                     {pdt.category}
