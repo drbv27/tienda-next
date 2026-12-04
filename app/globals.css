@@ -272,12 +272,6 @@ main h2::after {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  box-shadow: var(--sombra);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-.tarjeta:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--sombra-alta);
 }
 .tarjeta > :not(img) { margin-inline: 18px; }
 
@@ -560,11 +554,7 @@ body.modo-oscuro .pill.activa { color: #fff; }
   padding: 10px 14px;
   border-radius: 12px;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(232, 89, 12, 0.3);
-  transition: transform 0.15s ease, filter 0.15s ease;
 }
-.btn-agregar:hover:not(:disabled) { filter: brightness(1.08); transform: translateY(-2px); }
-.btn-agregar:active:not(:disabled) { transform: translateY(0) scale(0.98); }
 .btn-agregar:disabled {
   background: var(--suave);
   color: var(--gris);
