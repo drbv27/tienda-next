@@ -13,6 +13,7 @@ import {
 
 const ProductPage = async ({ params }) => {
     const { id } = await(params)
+    await new Promise(r => setTimeout(r,3000))
     const res = await fetch(`https://dummyjson.com/products/${id}`)
     if(!res.ok) notFound()
     const pdt = await res.json()

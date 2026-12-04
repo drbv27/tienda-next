@@ -3,6 +3,7 @@ import Catalogo from "./components/Catalogo"
 const URL_PRODUCTOS = "https://dummyjson.com/products?limit=190"
 
 const Home = async () => {
+  //await new Promise(r => setTimeout(r,3000)) //ojo temporal solo para poderlo ver  por que es emuy rapido
   const res = await fetch(URL_PRODUCTOS)
   const data = await res.json()
 
