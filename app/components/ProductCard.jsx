@@ -7,7 +7,7 @@ const ProductCard = ({producto}) => {
     const {id,sku,precio,nombre,imagen,categoria,stock,descuento} = producto
 
   return (
-    <article className={ stock===0 ? "tarjeta agotado" : "tarjeta" }>
+    <article className={ stock===0 ? "tarjeta agotado shadow-md" : "tarjeta shadow-md trasition duration-300 hover:traslate-y-1 hover:shadow-xl" }>
         <Link href={`/producto/${id}`} className="tarjeta-enlace">
             <Image src={imagen} width={300} height={300} alt={nombre}/>
             <h3>{nombre}</h3>
