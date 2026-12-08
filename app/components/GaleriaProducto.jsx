@@ -18,7 +18,7 @@ const GaleriaProducto = ({imagenes,titulo}) => {
             height={500}
             className="h-auto w-full self-start rounded-xl bg-orange-50"
             />
-            )
+        )
     }
   return (
     <Carousel opts={{loop:true}} className="self-start">
