@@ -11,6 +11,9 @@ export interface Producto {
     marca?: string
 }
 
+//aqui
+
+
 //lo que usamos de la API de dummyjson (no tipamos todo: solo que leamos o neecsitemos)
 export interface ProductoAPI {
     id: number

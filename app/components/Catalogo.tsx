@@ -1,7 +1,8 @@
 import ProductCard from "./ProductCard"
+import {Producto} from "@/types/producto"
 
 
-const Catalogo = ({arrayProductos}) => {
+const Catalogo = ({arrayProductos}:{arrayProductos:Producto[]}) => {
   return (
     <>
         <p>Mostrando {arrayProductos.length} productos</p>

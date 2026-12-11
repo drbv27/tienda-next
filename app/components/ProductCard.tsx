@@ -1,9 +1,13 @@
 import Image from "next/image"
 import Link from "next/link"
 import BotonAgregar from "./BotonAgregar"
+import type {Producto} from "@/types/producto" //1.import nuevp trayendo la interfaz de producto que ya habiamos creado en types
 
+interface ProductCardProps {
+  producto:Producto
+}
 
-const ProductCard = ({producto}) => {
+const ProductCard = ({producto}:{producto:Producto}) => { //2. la etiqueta para usar la interfaz
     const {id,sku,precio,nombre,imagen,categoria,stock,descuento} = producto
 
   return (
